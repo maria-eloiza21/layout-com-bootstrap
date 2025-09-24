@@ -1,0 +1,89 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+  margin: 0;
+}
+
+header {
+  background: linear-gradient(90deg, #6a5acd, #7b68ee);
+  padding: 15px 0;
+  border-bottom: 3px solid #5a4fcf;
+}
+header img {
+  width: 60px;       /* tamanho do logo */
+  height: 60px;
+  border-radius: 50%;
+}
+header nav a {
+  color: #fff;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+header nav a:hover {
+  color: #dcdcff;
+}
+
+section h2, section h3, section h4 {
+  color: #4b4b6a;
+  font-weight: 600;
+}
+.hero-img {
+  width: 120px;      /* foto principal menor */
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+.lead {
+  max-width: 700px;
+  margin: 0 auto;
+  color: #555;
+}
+
+.row img.rounded-circle {
+  width: 80px;       /* fotos do time menores */
+  height: 80px;
+  object-fit: cover;
+  border: 3px solid #6a5acd;
+  transition: transform 0.3s;
+}
+.row img.rounded-circle:hover {
+  transform: scale(1.05);
+}
+h5 {
+  color: #6a5acd;
+}
+
+.container h4 {
+  color: #7b68ee;
+  margin-bottom: 10px;
+}
+.container p {
+  color: #444;
+}
+
+.img-fluid {
+  max-width: 200px;  /* limite para as imagens finais */
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+.img-fluid:hover {
+  transform: scale(1.02);
+}
+
+footer {
+  background: #6a5acd;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  border-top: 3px solid #5a4fcf;
+}
+footer strong {
+  color: #dcdcff;
+}
